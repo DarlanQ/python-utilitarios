@@ -1,0 +1,19 @@
+O que esse script ensina sobre Python:
+arquivo.stat().st_mtime: Acessa os metadados do arquivo (Data de Modificação). É como o ls -l do Linux, mas dentro do Python.
+
+arquivo.unlink(): É o comando "raiz" para deletar um arquivo. Muito mais limpo que usar chamadas de sistema.
+
+Lógica de Tempo: Em Python, o tempo é contado em segundos desde 1970 (Era Unix). Por isso multiplicamos 90 dias * 24 horas * 3600 segundos.
+
+Com isso, você fechou o ciclo: sites seguros na nuvem e backups organizados localmente. Gostaria que eu te mostrasse como agendar esse script para rodar automaticamente todo domingo à noite no seu Pop!_OS usando o Cron? Seria o toque final de mestre na sua automação!
+
+
+
+Como testar:
+Abra o seu VSCodium (ou o editor que preferir).
+
+Cole o código e salve como organizador_backups.py.
+
+No terminal, rode: python3 organizador_backups.py.
+
+

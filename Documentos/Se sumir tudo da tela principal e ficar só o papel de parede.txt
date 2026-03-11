@@ -1,0 +1,5 @@
+Se sumir tudo da tela principal e ficar só o papel de parede>
+Super + T (abrir terminal)
+
+killall cosmic-comp
+

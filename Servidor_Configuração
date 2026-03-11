@@ -1,0 +1,548 @@
+darlan@servidor-cadastro:~$ sudo lshw
+[sudo] senha para darlan:
+servidor-cadastro
+    description: Desktop Computer
+    product: AM1M-S2H (To be filled by O.E.M.)
+    vendor: Gigabyte Technology Co., Ltd.
+    version: To be filled by O.E.M.
+    serial: To be filled by O.E.M.
+    width: 64 bits
+    capabilities: smbios-2.7 dmi-2.7 smp vsyscall32
+    configuration: boot=normal chassis=desktop family=To be filled by O.E.M. sku=To be filled by O.E.M. uuid=03d40274-0435-05a8-4906-620700080009
+  *-core
+       description: Placa-mãe
+       product: AM1M-S2H
+       vendor: Gigabyte Technology Co., Ltd.
+       physical id: 0
+       version: x.x
+       serial: To be filled by O.E.M.
+       slot: To be filled by O.E.M.
+     *-firmware
+          description: BIOS
+          vendor: American Megatrends Inc.
+          physical id: 0
+          version: F1
+          date: 01/27/2014
+          size: 64KiB
+          capacity: 4MiB
+          capabilities: pci upgrade shadowing cdboot bootselect socketedrom edd int13floppy1200 int13floppy720 int13floppy2880 int5printscreen int9keyboard int14serial int17printer acpi usb biosbootspecification uefi
+     *-memory
+          description: System Memory
+          physical id: 2c
+          slot: Placa de sistema ou placa-mãe
+          size: 4GiB
+        *-bank:0
+             description: SODIMM DDR3 [empty]
+             product: A1_PartNum0
+             vendor: A1_Manufacturer0
+             physical id: 0
+             serial: A1_SerialNum0
+             slot: DIMM 0
+             width: 64 bits
+        *-bank:1
+             description: DIMM DDR3 Síncrono Unbuffered (Unregistered) 1600 MHz (0,6 ns)
+             product: 99U5584-005.A00LF
+             vendor: Kingston
+             physical id: 1
+             serial: 19039002
+             slot: DIMM 1
+             size: 4GiB
+             width: 64 bits
+             clock: 1600MHz (0.6ns)
+     *-cache:0
+          description: L1 cache
+          physical id: 32
+          slot: L1 CACHE
+          size: 128KiB
+          capacity: 128KiB
+          clock: 1GHz (1.0ns)
+          capabilities: pipeline-burst internal write-back unified
+          configuration: level=1
+     *-cache:1
+          description: L2 cache
+          physical id: 33
+          slot: L2 CACHE
+          size: 1MiB
+          capacity: 1MiB
+          clock: 1GHz (1.0ns)
+          capabilities: pipeline-burst internal write-back unified
+          configuration: level=2
+     *-cpu
+          description: CPU
+          product: AMD Sempron(tm) 2650 APU with Radeon(tm) R3
+          vendor: Advanced Micro Devices [AMD]
+          physical id: 34
+          bus info: cpu@0
+          version: 22.0.1
+          slot: P0
+          size: 1447MHz
+          capacity: 1450MHz
+          width: 64 bits
+          clock: 100MHz
+          capabilities: lm fpu fpu_exception wp vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp x86-64 constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf pni pclmulqdq monitor ssse3 cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt topoext perfctr_nb bpext perfctr_llc hw_pstate proc_feedback ssbd vmmcall bmi1 xsaveopt arat npt lbrv svm_lock nrip_save tsc_scale flushbyasid decodeassists pausefilter pfthreshold overflow_recov cpufreq
+          configuration: cores=2 enabledcores=2 microcode=117440783 threads=2
+     *-pci:0
+          description: Host bridge
+          product: Family 16h Processor Root Complex
+          vendor: Advanced Micro Devices, Inc. [AMD]
+          physical id: 100
+          bus info: pci@0000:00:00.0
+          version: 00
+          width: 32 bits
+          clock: 33MHz
+        *-display
+             description: VGA compatible controller
+             product: Kabini [Radeon HD 8240 / R3 Series]
+             vendor: Advanced Micro Devices, Inc. [AMD/ATI]
+             physical id: 1
+             bus info: pci@0000:00:01.0
+             logical name: /dev/fb0
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm pciexpress msi vga_controller bus_master cap_list rom fb
+             configuration: depth=32 driver=radeon latency=0 resolution=1366,768
+             resources: irq:33 memory:c0000000-cfffffff memory:d0000000-d07fffff ioport:f000(size=256) memory:feb00000-feb3ffff memory:c0000-dffff
+        *-multimedia:0
+             description: Audio device
+             product: Kabini HDMI/DP Audio
+             vendor: Advanced Micro Devices, Inc. [AMD/ATI]
+             physical id: 1.1
+             bus info: pci@0000:00:01.1
+             logical name: card0
+             logical name: /dev/snd/controlC0
+             logical name: /dev/snd/hwC0D0
+             logical name: /dev/snd/pcmC0D3p
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm pciexpress msi bus_master cap_list
+             configuration: driver=snd_hda_intel latency=0
+             resources: irq:35 memory:feb64000-feb67fff
+           *-input
+                product: HDA ATI HDMI HDMI/DP,pcm=3
+                physical id: 0
+                logical name: input8
+                logical name: /dev/input/event7
+        *-pci
+             description: PCI bridge
+             product: Family 16h Processor Functions 5:1
+             vendor: Advanced Micro Devices, Inc. [AMD]
+             physical id: 2.3
+             bus info: pci@0000:00:02.3
+             version: 00
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pm pciexpress msi ht normal_decode bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:25 ioport:e000(size=4096) memory:fea00000-feafffff ioport:d0800000(size=1048576)
+           *-network
+                description: Ethernet interface
+                product: RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller
+                vendor: Realtek Semiconductor Co., Ltd.
+                physical id: 0
+                bus info: pci@0000:01:00.0
+                logical name: enp1s0
+                version: 06
+                serial: 74:d4:35:a8:49:62
+                size: 100Mbit/s
+                capacity: 1Gbit/s
+                width: 64 bits
+                clock: 33MHz
+                capabilities: pm msi pciexpress msix vpd bus_master cap_list ethernet physical tp mii 10bt 10bt-fd 100bt 100bt-fd 1000bt 1000bt-fd autonegotiation
+                configuration: autonegotiation=on broadcast=yes driver=r8169 driverversion=6.8.0-101-generic duplex=full firmware=rtl8168e-3_0.0.4 03/27/12 ip=192.168.1.5 latency=0 link=yes multicast=yes port=twisted pair speed=100Mbit/s
+                resources: irq:27 ioport:e000(size=256) memory:fea00000-fea00fff memory:d0800000-d0803fff
+        *-usb:0
+             description: USB controller
+             product: FCH USB XHCI Controller
+             vendor: Advanced Micro Devices, Inc. [AMD]
+             physical id: 10
+             bus info: pci@0000:00:10.0
+             version: 01
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi msix pciexpress xhci bus_master cap_list
+             configuration: driver=xhci_hcd latency=0
+             resources: irq:18 memory:feb68000-feb69fff
+           *-usbhost:0
+                product: xHCI Host Controller
+                vendor: Linux 6.8.0-101-generic xhci-hcd
+                physical id: 0
+                bus info: usb@5
+                logical name: usb5
+                version: 6.08
+                capabilities: usb-2.00
+                configuration: driver=hub slots=2 speed=480Mbit/s
+              *-usb
+                   description: Mouse
+                   product: YSPRINGTECH USB OPTICAL MOUSE
+                   vendor: YSPRINGTECH
+                   physical id: 1
+                   bus info: usb@5:1
+                   logical name: input7
+                   logical name: /dev/input/event4
+                   logical name: /dev/input/mouse0
+                   version: 0.00
+                   capabilities: usb-2.00 usb
+                   configuration: driver=usbhid maxpower=100mA speed=1Mbit/s
+           *-usbhost:1
+                product: xHCI Host Controller
+                vendor: Linux 6.8.0-101-generic xhci-hcd
+                physical id: 1
+                bus info: usb@6
+                logical name: usb6
+                version: 6.08
+                capabilities: usb-3.00
+                configuration: driver=hub slots=2 speed=5000Mbit/s
+        *-sata
+             description: SATA controller
+             product: FCH SATA Controller [AHCI mode]
+             vendor: Advanced Micro Devices, Inc. [AMD]
+             physical id: 11
+             bus info: pci@0000:00:11.0
+             logical name: scsi0
+             logical name: scsi1
+             version: 40
+             width: 32 bits
+             clock: 66MHz
+             capabilities: sata pm msi ahci_1.0 bus_master cap_list emulated
+             configuration: driver=ahci latency=32
+             resources: irq:26 ioport:f140(size=8) ioport:f130(size=4) ioport:f120(size=8) ioport:f110(size=4) ioport:f100(size=16) memory:feb6e000-feb6e3ff
+           *-disk
+                description: ATA Disk
+                product: P4-120
+                physical id: 0
+                bus info: scsi@0:0.0.0
+                logical name: /dev/sda
+                version: D3.2
+                serial: 0030386071327
+                size: 111GiB (120GB)
+                capabilities: gpt-1.00 partitioned partitioned:gpt
+                configuration: ansiversion=5 guid=77983754-6493-447f-9cda-7ca91d124bd2 logicalsectorsize=512 sectorsize=512
+              *-volume:0 UNCLAIMED
+                   description: Windows FAT volume
+                   vendor: mkfs.fat
+                   physical id: 1
+                   bus info: scsi@0:0.0.0,1
+                   version: FAT32
+                   serial: 6446-5c4a
+                   size: 1073MiB
+                   capacity: 1074MiB
+                   capabilities: boot fat initialized
+                   configuration: FATs=2 filesystem=fat
+              *-volume:1
+                   description: EXT4 volume
+                   vendor: Linux
+                   physical id: 2
+                   bus info: scsi@0:0.0.0,2
+                   logical name: /dev/sda2
+                   logical name: /
+                   version: 1.0
+                   serial: 4ad26244-a8eb-4f80-a8de-4bf2c55b7458
+                   size: 110GiB
+                   capabilities: journaled extended_attributes large_files huge_files dir_nlink recover 64bit extents ext4 ext2 initialized
+                   configuration: created=2025-05-02 18:16:55 filesystem=ext4 lastmountpoint=/ modified=2026-03-03 09:02:29 mount.fstype=ext4 mount.options=rw,relatime mounted=2026-03-03 09:02:33 state=mounted
+           *-cdrom
+                description: DVD-RAM writer
+                product: DVDRAM GH22NS40
+                vendor: HL-DT-ST
+                physical id: 1
+                bus info: scsi@1:0.0.0
+                logical name: /dev/cdrom
+                logical name: /dev/sr0
+                version: NL02
+                capabilities: removable audio cd-r cd-rw dvd dvd-r dvd-ram
+                configuration: ansiversion=5 status=nodisc
+        *-usb:1
+             description: USB controller
+             product: FCH USB OHCI Controller
+             vendor: Advanced Micro Devices, Inc. [AMD]
+             physical id: 12
+             bus info: pci@0000:00:12.0
+             version: 39
+             width: 32 bits
+             clock: 66MHz
+             capabilities: ohci bus_master
+             configuration: driver=ohci-pci latency=32
+             resources: irq:18 memory:feb6d000-feb6dfff
+           *-usbhost
+                product: OHCI PCI host controller
+                vendor: Linux 6.8.0-101-generic ohci_hcd
+                physical id: 1
+                bus info: usb@3
+                logical name: usb3
+                version: 6.08
+                capabilities: usb-1.10
+                configuration: driver=hub slots=4 speed=12Mbit/s
+              *-usb
+                   description: Keyboard
+                   product: SEMICO USB Keyboard
+                   vendor: SEMICO
+                   physical id: 2
+                   bus info: usb@3:2
+                   logical name: input2
+                   logical name: /dev/input/event2
+                   logical name: input2::capslock
+                   logical name: input2::compose
+                   logical name: input2::kana
+                   logical name: input2::numlock
+                   logical name: input2::scrolllock
+                   logical name: input3
+                   logical name: /dev/input/event3
+                   logical name: input4
+                   logical name: /dev/input/event5
+                   logical name: input6
+                   logical name: /dev/input/event6
+                   version: 1.10
+                   capabilities: usb-1.10 usb
+                   configuration: driver=usbhid maxpower=500mA speed=1Mbit/s
+        *-usb:2
+             description: USB controller
+             product: FCH USB EHCI Controller
+             vendor: Advanced Micro Devices, Inc. [AMD]
+             physical id: 12.2
+             bus info: pci@0000:00:12.2
+             version: 39
+             width: 32 bits
+             clock: 66MHz
+             capabilities: pm debug ehci bus_master cap_list
+             configuration: driver=ehci-pci latency=32
+             resources: irq:17 memory:feb6c000-feb6c0ff
+           *-usbhost
+                product: EHCI Host Controller
+                vendor: Linux 6.8.0-101-generic ehci_hcd
+                physical id: 1
+                bus info: usb@1
+                logical name: usb1
+                version: 6.08
+                capabilities: usb-2.00
+                configuration: driver=hub slots=4 speed=480Mbit/s
+        *-usb:3
+             description: USB controller
+             product: FCH USB OHCI Controller
+             vendor: Advanced Micro Devices, Inc. [AMD]
+             physical id: 13
+             bus info: pci@0000:00:13.0
+             version: 39
+             width: 32 bits
+             clock: 66MHz
+             capabilities: ohci bus_master
+             configuration: driver=ohci-pci latency=32
+             resources: irq:18 memory:feb6b000-feb6bfff
+           *-usbhost
+                product: OHCI PCI host controller
+                vendor: Linux 6.8.0-101-generic ohci_hcd
+                physical id: 1
+                bus info: usb@4
+                logical name: usb4
+                version: 6.08
+                capabilities: usb-1.10
+                configuration: driver=hub slots=4 speed=12Mbit/s
+        *-usb:4
+             description: USB controller
+             product: FCH USB EHCI Controller
+             vendor: Advanced Micro Devices, Inc. [AMD]
+             physical id: 13.2
+             bus info: pci@0000:00:13.2
+             version: 39
+             width: 32 bits
+             clock: 66MHz
+             capabilities: pm debug ehci bus_master cap_list
+             configuration: driver=ehci-pci latency=32
+             resources: irq:17 memory:feb6a000-feb6a0ff
+           *-usbhost
+                product: EHCI Host Controller
+                vendor: Linux 6.8.0-101-generic ehci_hcd
+                physical id: 1
+                bus info: usb@2
+                logical name: usb2
+                version: 6.08
+                capabilities: usb-2.00
+                configuration: driver=hub slots=4 speed=480Mbit/s
+        *-serial
+             description: SMBus
+             product: FCH SMBus Controller
+             vendor: Advanced Micro Devices, Inc. [AMD]
+             physical id: 14
+             bus info: pci@0000:00:14.0
+             version: 3a
+             width: 32 bits
+             clock: 66MHz
+             configuration: driver=piix4_smbus latency=0
+             resources: irq:0
+        *-multimedia:1
+             description: Audio device
+             product: FCH Azalia Controller
+             vendor: Advanced Micro Devices, Inc. [AMD]
+             physical id: 14.2
+             bus info: pci@0000:00:14.2
+             logical name: card1
+             logical name: /dev/snd/controlC1
+             logical name: /dev/snd/hwC1D0
+             logical name: /dev/snd/pcmC1D0c
+             logical name: /dev/snd/pcmC1D0p
+             logical name: /dev/snd/pcmC1D1p
+             logical name: /dev/snd/pcmC1D2c
+             version: 02
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm bus_master cap_list
+             configuration: driver=snd_hda_intel latency=32
+             resources: irq:16 memory:feb60000-feb63fff
+           *-input:0
+                product: HD-Audio Generic Front Mic
+                physical id: 0
+                logical name: input10
+                logical name: /dev/input/event9
+           *-input:1
+                product: HD-Audio Generic Line
+                physical id: 1
+                logical name: input11
+                logical name: /dev/input/event10
+           *-input:2
+                product: HD-Audio Generic Line Out
+                physical id: 2
+                logical name: input12
+                logical name: /dev/input/event11
+           *-input:3
+                product: HD-Audio Generic Rear Mic
+                physical id: 3
+                logical name: input9
+                logical name: /dev/input/event8
+        *-isa
+             description: ISA bridge
+             product: FCH LPC Bridge
+             vendor: Advanced Micro Devices, Inc. [AMD]
+             physical id: 14.3
+             bus info: pci@0000:00:14.3
+             version: 11
+             width: 32 bits
+             clock: 66MHz
+             capabilities: isa bus_master
+             configuration: latency=0
+           *-pnp00:00
+                product: PnP device PNP0c01
+                physical id: 0
+                capabilities: pnp
+                configuration: driver=system
+           *-pnp00:01
+                product: PnP device PNP0c02
+                physical id: 1
+                capabilities: pnp
+                configuration: driver=system
+           *-pnp00:02
+                product: PnP device PNP0c02
+                physical id: 2
+                capabilities: pnp
+                configuration: driver=system
+           *-pnp00:03
+                product: PnP device PNP0501
+                physical id: 3
+                capabilities: pnp
+                configuration: driver=serial
+           *-pnp00:04
+                product: PnP device PNP0400
+                physical id: 4
+                capabilities: pnp
+                configuration: driver=parport_pc
+           *-pnp00:05
+                product: PnP device PNP0c02
+                physical id: 5
+                capabilities: pnp
+                configuration: driver=system
+           *-pnp00:06
+                product: PnP device PNP0b00
+                physical id: 6
+                capabilities: pnp
+                configuration: driver=rtc_cmos
+           *-pnp00:07
+                product: PnP device PNP0c02
+                physical id: 7
+                capabilities: pnp
+                configuration: driver=system
+           *-pnp00:08
+                product: PnP device PNP0c02
+                physical id: 8
+                capabilities: pnp
+                configuration: driver=system
+     *-pci:1
+          description: Host bridge
+          product: Family 16h Processor Function 0
+          vendor: Advanced Micro Devices, Inc. [AMD]
+          physical id: 101
+          bus info: pci@0000:00:02.0
+          version: 00
+          width: 32 bits
+          clock: 33MHz
+     *-pci:2
+          description: Host bridge
+          product: Family 16h Processor Function 0
+          vendor: Advanced Micro Devices, Inc. [AMD]
+          physical id: 102
+          bus info: pci@0000:00:18.0
+          version: 00
+          width: 32 bits
+          clock: 33MHz
+     *-pci:3
+          description: Host bridge
+          product: Family 16h Processor Function 1
+          vendor: Advanced Micro Devices, Inc. [AMD]
+          physical id: 103
+          bus info: pci@0000:00:18.1
+          version: 00
+          width: 32 bits
+          clock: 33MHz
+     *-pci:4
+          description: Host bridge
+          product: Family 16h Processor Function 2
+          vendor: Advanced Micro Devices, Inc. [AMD]
+          physical id: 104
+          bus info: pci@0000:00:18.2
+          version: 00
+          width: 32 bits
+          clock: 33MHz
+     *-pci:5
+          description: Host bridge
+          product: Family 16h Processor Function 3
+          vendor: Advanced Micro Devices, Inc. [AMD]
+          physical id: 105
+          bus info: pci@0000:00:18.3
+          version: 00
+          width: 32 bits
+          clock: 33MHz
+          configuration: driver=k10temp
+          resources: irq:0
+     *-pci:6
+          description: Host bridge
+          product: Family 16h Processor Function 4
+          vendor: Advanced Micro Devices, Inc. [AMD]
+          physical id: 106
+          bus info: pci@0000:00:18.4
+          version: 00
+          width: 32 bits
+          clock: 33MHz
+          configuration: driver=fam15h_power
+          resources: irq:0
+     *-pci:7
+          description: Host bridge
+          product: Family 16h Processor Function 5
+          vendor: Advanced Micro Devices, Inc. [AMD]
+          physical id: 107
+          bus info: pci@0000:00:18.5
+          version: 00
+          width: 32 bits
+          clock: 33MHz
+  *-input:0
+       product: Power Button
+       physical id: 1
+       logical name: input0
+       logical name: /dev/input/event0
+       capabilities: platform
+  *-input:1
+       product: Power Button
+       physical id: 2
+       logical name: input1
+       logical name: /dev/input/event1
+       capabilities: platform
+darlan@servidor-cadastro:~$
+

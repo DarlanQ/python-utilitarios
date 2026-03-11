@@ -1,0 +1,2 @@
+source .venv/bin/activate
+Para fechar o ambiente quando terminar, basta digitar deactivate no terminal.

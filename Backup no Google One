@@ -1,0 +1,69 @@
+Agora você roda apenas com: ./backup_drive.py
+
+
+Excelente escolha, Darlan! Como você tem **200 GB** (um espaço considerável, mas não infinito para quem lida com muitos projetos e mídias), manter o controle é essencial. O Rclone tem ferramentas nativas que funcionam como o `df` ou o `du` do Linux, mas voltadas para a nuvem.
+
+Aqui estão as três formas mais eficientes de monitorar seu espaço diretamente pelo terminal do Debian:
+
+---
+
+### 1. Visão Geral (O comando "Onde estou?")
+
+Para ver o total, o que já foi usado e o que ainda resta dos seus 200 GB, use o comando `about`:
+
+```bash
+rclone about "Google One do Darlan":
+
+```
+
+**O que ele mostra:**
+
+* **Total:** O tamanho da sua conta (200 GB).
+* **Used:** Quanto você já ocupou.
+* **Free:** O "respiro" que você ainda tem.
+
+---
+
+### 2. Visão Detalhada da Pasta de Backup
+
+Se você quiser saber exatamente quanto a sua pasta de códigos e estudos da faculdade está ocupando, use o `size`:
+
+```bash
+rclone size "Google One do Darlan":Backup_Projetos
+
+```
+
+**O que ele mostra:**
+
+* A quantidade total de arquivos.
+* O tamanho total em MiB/GiB.
+
+---
+
+### 3. O Modo "Raio-X" (Interativo)
+
+Este é o meu favorito para desenvolvedores. O Rclone tem uma ferramenta chamada **ncdu** (similar ao utilitário de disco do Linux). Ele abre uma interface interativa no terminal onde você pode navegar pelas pastas e ver quais arquivos são os "vilões" do espaço.
+
+```bash
+rclone ncdu "Google One do Darlan":
+
+```
+
+**Como usar:**
+
+* Use as **setas** para navegar.
+* Pressione **`q`** para sair.
+* Ele calcula o tamanho de cada subpasta em tempo real.
+
+rclone ls "Google One do Darlan":Backup_Projetos | head -n 20
+
+---
+
+### Dica de Veterano: Evitando o "Lixo" Digital
+
+Como você está estudando **Sistemas para Internet**, note que pastas como `node_modules` (JS) ou ambientes virtuais (`.venv` em Python) podem conter milhares de arquivos pequenos que tornam o backup lento e pesado.
+
+> [!TIP]
+> No seu script de backup, o uso da flag `--exclude` que configuramos é o seu melhor aliado para manter esses 200 GB limpos por muito mais tempo.
+
+
